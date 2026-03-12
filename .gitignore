@@ -1,0 +1,95 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.lxt
+*.fst
+*.ghw
+
+# Waveform viewer configs
+*.gtkw
+*.sav
+
+# Log files
+*.log
+transcript
+
+# ModelSim/QuestaSim
+work/
+*.wlf
+*.vstf
+*.ini
+modelsim.ini
+
+# Vivado
+*.jou
+*.pb
+*.wdb
+vivado*.backup.log
+vivado_pid*.str
+vivado_pid*.debug
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+vivado_project/
+.Xil/
+
+# Quartus
+*.qpf
+*.qsf
+*.qws
+db/
+incremental_db/
+output_files/
+
+# ISE
+*.xise
+*.gise
+iseconfig/
+_xmsgs/
+xlnx_auto_0_xdb/
+
+# VCS
+*.daidir
+csrc/
+simv
+simv.daidir/
+ucli.key
+
+# NC-Verilog
+*.shm/
+*.diag
+INCA_libs/
+
+# Other
+*.o
+*.a
+*.so
+*.exe
+*.out
+a.out
+*.suo
+*.user
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Python (if used for scripting)
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Documentation builds
+docs/_build/
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
